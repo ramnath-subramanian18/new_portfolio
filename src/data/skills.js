@@ -1,58 +1,77 @@
 export const skillsData = {
-  intro: "I love to learn new things and experiment with new technologies.\nThese are some of the major languages, technologies, tools and platforms I have worked with:",
+  intro:
+    "I enjoy learning new technologies and building solutions that combine infrastructure automation, networking, AI, cloud, and software engineering. Here are some of the technologies I have worked with:",
+
   skills: [
     {
-      title: "Networking & Infrastructure",
+      title: "Infrastructure & Networking",
       items: [
-        { icon: "images/skills/Ansible_logo.svg.png", title: "Ansible" },
+        { icon: "images/skills/cisco.png", title: "Cisco Switching & Routing" },
+        { icon: "images/skills/paloalto.jpeg", title: "Palo Alto" },
         { icon: "images/skills/f5.png", title: "F5 BIG-IP" },
-        { icon: "images/skills/cisco.png", title: "Cisco IOS" },
-  { icon: "images/skills/paloalto.jpeg", title: "Palo Alto" },
-        { icon: "images/skills/zabbix.png", title: "Zabbix" },
-        { icon: "images/skills/grafana.png", title: "Grafana" },
-        { icon: "images/skills/splunk.png", title: "Splunk" },
-        { icon: "images/skills/network.png", title: "Network Design" }
+        { icon: "images/skills/network.png", title: "TCP/IP" },
+        { icon: "images/skills/network.png", title: "DNS / DHCP" },
+        { icon: "images/skills/network.png", title: "VLAN / STP / OSPF" },
+        { icon: "images/skills/network.png", title: "ACLs" },
+        { icon: "images/skills/network.png", title: "SD-WAN" }
       ]
     },
+
     {
-      title: "FullStack",
+      title: "Automation & DevOps",
       items: [
         { icon: "images/skills/python.png", title: "Python" },
-        { icon: "images/skills/js.png", title: "JavaScript" },
-        { icon: "images/skills/java.png", title: "Java" },
-        { icon: "images/skills/php.png", title: "PHP" },
-        { icon: "images/skills/html.webp", title: "HTML" },
-        { icon: "images/skills/css.png", title: "CSS" },
+        { icon: "images/skills/Ansible_logo.svg.png", title: "Ansible" },
         { icon: "images/skills/bash.png", title: "Bash" },
-        { icon: "images/skills/plsql.png", title: "PL/SQL" }
+        { icon: "images/skills/docker.png", title: "Docker" },
+        { icon: "images/skills/kubernetes.svg", title: "Kubernetes" },
+        { icon: "images/skills/git.png", title: "Git" },
+        { icon: "images/skills/linux.jpeg", title: "Linux" },
+        { icon: "images/skills/azure-devops.png", title: "Azure DevOps" }
       ]
     },
+
     {
-      title: "Frameworks & Technologies",
+      title: "AI & Observability",
+      items: [
+        { icon: "images/skills/openai.png", title: "OpenAI API" },
+        { icon: "images/skills/langchain.png", title: "LangChain" },
+        { icon: "images/skills/llama.png", title: "LlamaIndex" },
+        { icon: "images/skills/chromadb.png", title: "ChromaDB" },
+        { icon: "images/skills/grafana.png", title: "Grafana" },
+        { icon: "images/skills/prometheus.png", title: "Prometheus" },
+        { icon: "images/skills/splunk.png", title: "Splunk" },
+        { icon: "images/skills/zabbix.png", title: "Zabbix" }
+      ]
+    },
+
+    {
+      title: "Software Development",
       items: [
         { icon: "images/skills/react.png", title: "React" },
-        { icon: "images/skills/nodejs.png", title: "Nodejs" },
-        { icon: "images/skills/docker.png", title: "Docker" },
-        { icon: "images/skills/pyspark.png", title: "Pyspark" },
-        { icon: "images/skills/hadoop.png", title: "Hadoop" },
-        { icon: "images/skills/flask.png", title: "Flask" }
+        { icon: "images/skills/flask.png", title: "Flask" },
+        { icon: "images/skills/spring.png", title: "Spring Boot" },
+        { icon: "images/skills/nodejs.png", title: "Node.js" },
+        { icon: "images/skills/java.png", title: "Java" },
+        { icon: "images/skills/js.png", title: "JavaScript" },
+        { icon: "images/skills/php.png", title: "PHP" },
+        { icon: "images/skills/html.webp", title: "HTML / CSS" }
       ]
     },
+
     {
       title: "Databases",
       items: [
+        { icon: "images/skills/mongo-db.png", title: "MongoDB" },
         { icon: "images/skills/mysql.png", title: "MySQL" },
-  { icon: "images/skills/mongo-db.png", title: "Mongo" },
-        { icon: "images/skills/redis.webp", title: "Redis" },
-        { icon: "images/skills/mssql.png", title: "MsSql" },
-        { icon: "images/skills/kafka.png", title: "Kafka" },
-        { icon: "images/skills/elastic.jpeg", title: "ELK" }
+        { icon: "images/skills/postgresql.svg", title: "PostgreSQL" },
+        { icon: "images/skills/mssql.png", title: "MS SQL Server" },
+        { icon: "images/skills/oracle.png", title: "Oracle 19c" },
+        { icon: "images/skills/redis.webp", title: "Redis" }
       ]
     }
   ]
 };
 
-// Backwards-compatible alias for components expecting `skills` (export the array expected by components)
+// Backwards-compatible alias
 export const skills = skillsData.skills;
-
-
